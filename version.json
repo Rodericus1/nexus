@@ -1,6 +1,6 @@
 {
-  "version": "1.5.3",
-  "notes": "Abrir apps arreglado: Steam y sus juegos, Epic, apps de la Microsoft Store, accesos del escritorio y frases como «¿puedes abrir…?».",
+  "version": "1.5.4",
+  "notes": "Contesta antes por voz: reconocimiento más rápido, menos espera al terminar de hablar y opción «Rápido» en Ajustes → Voz.",
   "file": "NexusSetup.exe",
-  "size": 687526
+  "size": 688306
 }
