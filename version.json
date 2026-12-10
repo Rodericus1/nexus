@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "notes": "Nuevo en Ajustes → Apariencia: píldora del color de la barra de tareas o transparente.",
+  "version": "1.5.2",
+  "notes": "La píldora se esconde junto con la barra de tareas en juegos y vídeos a pantalla completa.",
   "file": "NexusSetup.exe",
-  "size": 684791
+  "size": 685624
 }
