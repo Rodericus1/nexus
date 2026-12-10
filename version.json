@@ -1,6 +1,6 @@
 {
-  "version": "1.5.2",
-  "notes": "La píldora se esconde junto con la barra de tareas en juegos y vídeos a pantalla completa.",
+  "version": "1.5.3",
+  "notes": "Abrir apps arreglado: Steam y sus juegos, Epic, apps de la Microsoft Store, accesos del escritorio y frases como «¿puedes abrir…?».",
   "file": "NexusSetup.exe",
-  "size": 685624
+  "size": 687526
 }
