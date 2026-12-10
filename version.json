@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "notes": "App del iPhone mejor cuadrada; respuestas más rápidas (menos que leer para el modelo) y animaciones más ligeras.",
+  "version": "1.4.1",
+  "notes": "App del iPhone a pantalla completa (sin franjas arriba ni abajo) y volumen del PC arreglado.",
   "file": "NexusSetup.exe",
-  "size": 681820
+  "size": 682104
 }
