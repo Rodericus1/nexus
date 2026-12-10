@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "notes": "App del iPhone a pantalla completa (sin franjas arriba ni abajo) y volumen del PC arreglado.",
+  "version": "1.5.0",
+  "notes": "Manos libres solo hace caso si empiezas por «Nexus…»; ignora lo que hablas jugando; atajo Ctrl+Alt+Espacio para hablar.",
   "file": "NexusSetup.exe",
-  "size": 682104
+  "size": 683954
 }
