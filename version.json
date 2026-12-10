@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "notes": "Manos libres solo hace caso si empiezas por «Nexus…»; ignora lo que hablas jugando; atajo Ctrl+Alt+Espacio para hablar.",
+  "version": "1.5.1",
+  "notes": "Nuevo en Ajustes → Apariencia: píldora del color de la barra de tareas o transparente.",
   "file": "NexusSetup.exe",
-  "size": 683954
+  "size": 684791
 }
