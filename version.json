@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "notes": "Nexus en el iPhone: Ajustes → iPhone. Chat, voz, música, tiempo, hábitos y control del PC desde Safari.",
+  "version": "1.3.0",
+  "notes": "Agenda con Google Calendar, avisos iPhone↔PC, tema según la canción y traducción al vuelo (Ctrl+Alt+T).",
   "file": "NexusSetup.exe",
-  "size": 655589
+  "size": 680060
 }
