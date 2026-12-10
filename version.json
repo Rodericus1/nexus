@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "notes": "Arreglado el parpadeo: Nexus ya no desaparece un instante de la barra de tareas al recogerse.",
+  "version": "1.2.0",
+  "notes": "Nexus en el iPhone: Ajustes → iPhone. Chat, voz, música, tiempo, hábitos y control del PC desde Safari.",
   "file": "NexusSetup.exe",
-  "size": 629414
+  "size": 655589
 }
