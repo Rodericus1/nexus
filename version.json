@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "notes": "Nuevo en Ajustes → Apariencia → Fondo de Nexus: cristal (se ve el escritorio desenfocado) o transparente, también con el panel abierto.",
+  "version": "1.6.1",
+  "notes": "Fondo Cristal arreglado (sin el rectángulo oscuro) y más contraste en textos y botones con Cristal y Transparente.",
   "file": "NexusSetup.exe",
-  "size": 689528
+  "size": 689576
 }
