@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "notes": "Fondo Cristal arreglado (sin el rectángulo oscuro) y más contraste en textos y botones con Cristal y Transparente.",
+  "version": "1.6.2",
+  "notes": "Arreglado: el chat del PC daba «Error inesperado» al contestar. Arranque el doble de rápido, menos consumo en reposo y modo ahorro mientras juegas.",
   "file": "NexusSetup.exe",
-  "size": 689576
+  "size": 690811
 }
