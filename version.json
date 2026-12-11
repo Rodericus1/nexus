@@ -1,6 +1,6 @@
 {
-  "version": "1.5.4",
-  "notes": "Contesta antes por voz: reconocimiento más rápido, menos espera al terminar de hablar y opción «Rápido» en Ajustes → Voz.",
+  "version": "1.6.0",
+  "notes": "Nuevo en Ajustes → Apariencia → Fondo de Nexus: cristal (se ve el escritorio desenfocado) o transparente, también con el panel abierto.",
   "file": "NexusSetup.exe",
-  "size": 688306
+  "size": 689528
 }
