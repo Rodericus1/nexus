@@ -1,6 +1,6 @@
 {
-  "version": "1.6.2",
-  "notes": "Arreglado: el chat del PC daba «Error inesperado» al contestar. Arranque el doble de rápido, menos consumo en reposo y modo ahorro mientras juegas.",
+  "version": "1.6.3",
+  "notes": "iPhone: comprobación de conexión y botón «Arreglar» para el cortafuegos de Windows; el QR usa tu wifi por defecto.",
   "file": "NexusSetup.exe",
-  "size": 690811
+  "size": 692865
 }
