@@ -9,3 +9,6 @@ Windows puede mostrar "Windows protegió su PC": pulsa *Más información* → *
 ## Actualizaciones
 Nexus comprueba este repositorio (`version.json`) al arrancar y cada 6 horas, y se actualiza con un clic.
 Ver [PUBLICAR_ACTUALIZACIONES.md](PUBLICAR_ACTUALIZACIONES.md).
+
+## Usar Nexus desde el iPhone fuera de casa
+Con Tailscale (gratis): guía paso a paso en [TAILSCALE.md](TAILSCALE.md).

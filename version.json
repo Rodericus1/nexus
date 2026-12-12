@@ -1,6 +1,6 @@
 {
-  "version": "1.6.3",
-  "notes": "iPhone: comprobación de conexión y botón «Arreglar» para el cortafuegos de Windows; el QR usa tu wifi por defecto.",
+  "version": "1.6.4",
+  "notes": "Tailscale integrado: opción en el instalador y botón «Instalar Tailscale» en Ajustes → iPhone, con guía TAILSCALE.md.",
   "file": "NexusSetup.exe",
-  "size": 692865
+  "size": 693912
 }
