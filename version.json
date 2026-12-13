@@ -1,6 +1,6 @@
 {
-  "version": "1.6.5",
-  "notes": "Actualizaciones más fiables: Nexus coge siempre la versión más nueva publicada en GitHub.",
+  "version": "1.7.0",
+  "notes": "Memoria de verdad, buscar archivos hablando, elige la palabra para despertarlo, personalidades y ciudad del tiempo a elegir.",
   "file": "NexusSetup.exe",
-  "size": 693993
+  "size": 710092
 }

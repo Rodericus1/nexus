@@ -16,10 +16,13 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 ## Qué hace
 
 - **Vive en la barra de tareas.** Una píldora discreta con ondas que se mueven al hablar, el tiempo y la canción que suena. Un clic y se abre el panel; un clic fuera y se recoge.
-- **Habla y escucha.** Voz natural, micrófono con manos libres («Nexus, …») o un atajo de teclado para hablar. Mientras juegas no confunde lo que hablas con tus amigos.
-- **Controla el PC.** Abre apps y juegos (también los de Steam), cierra ventanas, sube el volumen, bloquea, apaga, busca y mueve archivos… Antes de algo delicado te pregunta.
+- **Habla y escucha.** Voz natural, micrófono con manos libres («Nexus, …») o un atajo de teclado para hablar. Mientras juegas no confunde lo que hablas con tus amigos. ¿Prefieres llamarlo «Jarvis» o «Friday»? Elige tú la palabra para despertarlo.
+- **Con memoria de verdad.** Cuéntale cosas («mi hermana se llama Ana», «el lunes tengo examen») y se las apunta solo, te avisa y las usa cuando vienen a cuento. Los planes caducan solos y puedes ver o borrar todo lo que sabe.
+- **Con personalidad.** Amigo, profesional, gracioso, sarcástico tipo Jarvis, breve… o descríbela tú («habla como un pirata»).
+- **Controla el PC.** Abre apps y juegos (también los de Steam), cierra ventanas, sube el volumen, bloquea, apaga… Antes de algo delicado te pregunta.
+- **Encuentra tus archivos hablando.** «Ábreme el PDF de mates de la semana pasada», «¿dónde está el Excel del presupuesto?», «abre lo último que descargué». Si hay varios, te los dice y eliges «el segundo».
 - **Música.** Pone lo que le pidas en Spotify, tus Me gusta y tus playlists, con la carátula de fondo.
-- **Tu día.** Tiempo y previsión de 7 días, noticias de última hora y búsquedas en internet.
+- **Tu día.** Tiempo y previsión de 7 días (de donde estés o de la ciudad que elijas), noticias de última hora y búsquedas en internet.
 - **Agenda.** Se conecta a Google Calendar: «¿qué tengo mañana?», «apunta dentista el jueves a las 5», recordatorios.
 - **Hábitos.** Cuánto tiempo pasas en cada app y web, tu día por horas y tus rachas. Todo se queda en tu PC.
 - **Traducción al vuelo.** Selecciona un texto en cualquier programa y pulsa `Ctrl + Alt + T`.
