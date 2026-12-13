@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "notes": "El texto y la voz salen a la vez: las palabras aparecen al ritmo en que Nexus las dice.",
+  "version": "1.7.2",
+  "notes": "Instalar y actualizar sin ventanas de CMD: solo una ventanita con la barra de carga.",
   "file": "NexusSetup.exe",
-  "size": 711562
+  "size": 712149
 }
