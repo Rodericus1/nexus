@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "notes": "Memoria de verdad, buscar archivos hablando, elige la palabra para despertarlo, personalidades y ciudad del tiempo a elegir.",
+  "version": "1.7.1",
+  "notes": "El texto y la voz salen a la vez: las palabras aparecen al ritmo en que Nexus las dice.",
   "file": "NexusSetup.exe",
-  "size": 710092
+  "size": 711562
 }
