@@ -83,4 +83,4 @@ Nexus mira si hay una versión nueva al arrancar y cada 6 horas. Cuando la hay, 
 Cuéntamelo en **[Issues](https://github.com/Rodericus1/nexus/issues/new/choose)**. Ayuda mucho adjuntar el archivo
 `nexus.log` (en *Ajustes → General → Abrir carpeta de datos*) y una captura.
 
-<sub>Nexus está en desarrollo: puede tener fallos. Probado en Windows 10 y 11.</sub>
+<sub>Nexus está en desarrollo y puede tener fallos: tus avisos ayudan a mejorarlo.</sub>
