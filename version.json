@@ -1,6 +1,6 @@
 {
-  "version": "1.6.4",
-  "notes": "Tailscale integrado: opción en el instalador y botón «Instalar Tailscale» en Ajustes → iPhone, con guía TAILSCALE.md.",
+  "version": "1.6.5",
+  "notes": "Actualizaciones más fiables: Nexus coge siempre la versión más nueva publicada en GitHub.",
   "file": "NexusSetup.exe",
-  "size": 693912
+  "size": 693993
 }
