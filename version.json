@@ -1,6 +1,6 @@
 {
-  "version": "1.7.2",
-  "notes": "Instalar y actualizar sin ventanas de CMD: solo una ventanita con la barra de carga.",
+  "version": "1.8.1",
+  "notes": "Habla como una persona, responde a cualquier pregunta (busca en internet lo de actualidad), contesta más rápido, voz más natural y descarga de modelos desde Ajustes.",
   "file": "NexusSetup.exe",
-  "size": 712149
+  "size": 716758
 }

@@ -13,9 +13,21 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 
 </div>
 
+## Novedades de la 1.8
+
+- **Habla como una persona.** Reacciona a lo que le cuentas, varía sus frases, te pregunta por tus cosas («¿Y qué tal fue?») y adapta lo que dice: corto para charlar, más largo cuando le pides que te explique algo.
+- **Sigue la conversación.** Recuerda lo que estabais hablando y sabe cuánto tiempo ha pasado: si vuelves al día siguiente, empieza una charla nueva.
+- **Responde a cualquier pregunta.** Si es de actualidad (resultados, precios, noticias, quién ocupa un cargo…) busca en internet antes de contestar y te dice la fuente.
+- **Contesta más rápido.** Aprovecha lo que ya ha leído de la conversación en vez de releerlo todo en cada pregunta.
+- **Voz más natural.** Dice las horas como una persona («a las seis y media de la tarde»), y lee bien precios, decimales y medidas.
+- **Descarga modelos de IA desde Ajustes**, con barra de progreso y una recomendación según la RAM de tu PC. Sin escribir comandos.
+- **Texto y voz a la vez.** Las palabras aparecen al ritmo en que las dice.
+- **Instalar y actualizar sin ventanas negras.** Solo una ventanita con una barra de carga.
+
 ## Qué hace
 
 - **Vive en la barra de tareas.** Una píldora discreta con ondas que se mueven al hablar, el tiempo y la canción que suena. Un clic y se abre el panel; un clic fuera y se recoge.
+- **Conversa como una persona.** Con naturalidad, recordando de qué habláis, y contesta a cualquier pregunta (si es de actualidad, lo busca en internet).
 - **Habla y escucha.** Voz natural, micrófono con manos libres («Nexus, …») o un atajo de teclado para hablar. Mientras juegas no confunde lo que hablas con tus amigos. ¿Prefieres llamarlo «Jarvis» o «Friday»? Elige tú la palabra para despertarlo.
 - **Con memoria de verdad.** Cuéntale cosas («mi hermana se llama Ana», «el lunes tengo examen») y se las apunta solo, te avisa y las usa cuando vienen a cuento. Los planes caducan solos y puedes ver o borrar todo lo que sabe.
 - **Con personalidad.** Amigo, profesional, gracioso, sarcástico tipo Jarvis, breve… o descríbela tú («habla como un pirata»).
