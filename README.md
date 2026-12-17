@@ -13,6 +13,13 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 
 </div>
 
+## Novedades de la 1.9
+
+- **Recordatorios.** «Recuérdame en 20 minutos sacar la pizza», «recuérdame mañana a las 9 llamar al médico». Tienen su propia pestaña, con atrasados, hoy, mañana y más adelante, y una línea para añadirlos escribiendo normal.
+- **Te avisa como una persona.** Cuando toca, la píldora se abre un poco y te lo dice por tu nombre: «Rodrigo, te recuerdo que tienes que tender la ropa». Puedes darle a Hecho, +10 min, o contestarle «ya está» o «luego».
+- **Botones de cristal líquido.** Las secciones son gotas de cristal como en el iPhone: la activa es una lente que se estira como el agua al cambiar de pestaña.
+- **Arreglos.** Ya no se pierde lo que escribes en otras pestañas cuando salta un aviso.
+
 ## Novedades de la 1.8
 
 - **Habla como una persona.** Reacciona a lo que le cuentas, varía sus frases, te pregunta por tus cosas («¿Y qué tal fue?») y adapta lo que dice: corto para charlar, más largo cuando le pides que te explique algo.
@@ -35,6 +42,7 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 - **Encuentra tus archivos hablando.** «Ábreme el PDF de mates de la semana pasada», «¿dónde está el Excel del presupuesto?», «abre lo último que descargué». Si hay varios, te los dice y eliges «el segundo».
 - **Música.** Pone lo que le pidas en Spotify, tus Me gusta y tus playlists, con la carátula de fondo.
 - **Tu día.** Tiempo y previsión de 7 días (de donde estés o de la ciudad que elijas), noticias de última hora y búsquedas en internet.
+- **Recordatorios.** «Recuérdame en media hora apagar el horno»: cuando toca, la píldora se abre un poco y te lo recuerda por tu nombre.
 - **Agenda.** Se conecta a Google Calendar: «¿qué tengo mañana?», «apunta dentista el jueves a las 5», recordatorios.
 - **Hábitos.** Cuánto tiempo pasas en cada app y web, tu día por horas y tus rachas. Todo se queda en tu PC.
 - **Traducción al vuelo.** Selecciona un texto en cualquier programa y pulsa `Ctrl + Alt + T`.

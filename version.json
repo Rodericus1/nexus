@@ -1,6 +1,6 @@
 {
-  "version": "1.8.1",
-  "notes": "Habla como una persona, responde a cualquier pregunta (busca en internet lo de actualidad), contesta más rápido, voz más natural y descarga de modelos desde Ajustes.",
+  "version": "1.9.3",
+  "notes": "Recordatorios que te avisan por tu nombre abriendo la píldora, botones de cristal líquido como en el iPhone y arreglos al escribir.",
   "file": "NexusSetup.exe",
-  "size": 716758
+  "size": 726156
 }
