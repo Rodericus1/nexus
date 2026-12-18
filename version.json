@@ -1,6 +1,7 @@
 {
-  "version": "1.9.3",
-  "notes": "Recordatorios que te avisan por tu nombre abriendo la píldora, botones de cristal líquido como en el iPhone y arreglos al escribir.",
+  "version": "1.9.4",
+  "notes": "Más seguro: te pregunta antes de actuar si ha leído algo de internet, bloquea comandos peligrosos, protege tus contraseñas, la app del iPhone solo funciona en tu red y las actualizaciones se verifican.",
   "file": "NexusSetup.exe",
-  "size": 726156
+  "size": 729550,
+  "sha256": "a3be29c18ed827b920058f433faa779c3f235436330ad8fa516556a16866c30d"
 }

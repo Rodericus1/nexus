@@ -18,6 +18,7 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 - **Recordatorios.** «Recuérdame en 20 minutos sacar la pizza», «recuérdame mañana a las 9 llamar al médico». Tienen su propia pestaña, con atrasados, hoy, mañana y más adelante, y una línea para añadirlos escribiendo normal.
 - **Te avisa como una persona.** Cuando toca, la píldora se abre un poco y te lo dice por tu nombre: «Rodrigo, te recuerdo que tienes que tender la ropa». Puedes darle a Hecho, +10 min, o contestarle «ya está» o «luego».
 - **Botones de cristal líquido.** Las secciones son gotas de cristal como en el iPhone: la activa es una lente que se estira como el agua al cambiar de pestaña.
+- **Más seguro.** Te pregunta antes de actuar si ha leído algo de internet, bloquea los comandos peligrosos, protege tus contraseñas y verifica cada actualización antes de instalarla.
 - **Arreglos.** Ya no se pierde lo que escribes en otras pestañas cuando salta un aviso.
 
 ## Novedades de la 1.8
@@ -30,6 +31,14 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 - **Descarga modelos de IA desde Ajustes**, con barra de progreso y una recomendación según la RAM de tu PC. Sin escribir comandos.
 - **Texto y voz a la vez.** Las palabras aparecen al ritmo en que las dice.
 - **Instalar y actualizar sin ventanas negras.** Solo una ventanita con una barra de carga.
+
+## Seguridad
+
+- **Tus claves y contraseñas** (de las IA, de Spotify, de Google) se guardan cifradas con Windows y no salen de tu PC.
+- **La IA no puede hacer cosas peligrosas por su cuenta.** Antes de borrar, mover, apagar o ejecutar algo delicado, te pregunta. Hay comandos que no ejecuta nunca (formatear, desactivar el antivirus, descargar y lanzar programas…), y no toca tus contraseñas, claves privadas ni los datos del navegador.
+- **Protección contra webs tramposas.** Si Nexus ha leído una web o un archivo y después intenta hacer algo en tu PC, siempre te lo pregunta antes, por si ese contenido escondía instrucciones.
+- **App del iPhone.** Solo funciona desde tu red de casa o desde Tailscale, con un código de un solo uso para emparejar y bloqueo tras varios intentos fallidos.
+- **Actualizaciones verificadas.** Antes de instalar una actualización, Nexus comprueba su huella digital (SHA-256) y, si no coincide con la publicada, la descarta.
 
 ## Qué hace
 
