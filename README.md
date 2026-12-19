@@ -13,6 +13,21 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 
 </div>
 
+## Novedades de la 1.9.5: Diagnóstico del PC
+
+- **Revisa tu ordenador.** Dile «revisa el PC» o «¿tengo virus?», o pulsa **Revisar ahora** en la nueva pestaña Diagnóstico. En menos de un minuto mira:
+  - el antivirus y si hay amenazas,
+  - los archivos de Windows dañados,
+  - la salud y el espacio del disco,
+  - los programas que arrancan solos y las tareas programadas falsas,
+  - los programas que no deberían estar instalados (adware, «optimizadores» de pega, activadores piratas),
+  - la red (redirecciones en el archivo hosts, proxys raros, firewall apagado),
+  - los archivos temporales y la papelera.
+- **Siempre pregunta antes de tocar nada.** Revisar solo mira. Cada problema tiene su botón y, antes de hacerlo, Nexus te dice exactamente qué va a pasar y espera tu «Sí, hazlo». Por voz igual: «limpia los temporales» o «arréglalo todo», te dice lo que haría y espera tu «sí».
+- **La IA no puede arreglar nada por su cuenta.** Solo puede leer el informe, así que un programa malicioso con un nombre tramposo no puede ordenarle nada.
+- **Se puede deshacer.** Lo que desactiva (programas de inicio, tareas, proxy, hosts) se guarda antes, y el botón **Deshacer último** lo devuelve.
+- **Usa las herramientas de Windows** (Microsoft Defender, SFC, DISM): Nexus no es un antivirus, te ayuda a usar el que ya tienes. Lo que necesita permisos de administrador te lo pide Windows.
+
 ## Novedades de la 1.9
 
 - **Recordatorios.** «Recuérdame en 20 minutos sacar la pizza», «recuérdame mañana a las 9 llamar al médico». Tienen su propia pestaña, con atrasados, hoy, mañana y más adelante, y una línea para añadirlos escribiendo normal.
@@ -52,6 +67,7 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 - **Música.** Pone lo que le pidas en Spotify, tus Me gusta y tus playlists, con la carátula de fondo.
 - **Tu día.** Tiempo y previsión de 7 días (de donde estés o de la ciudad que elijas), noticias de última hora y búsquedas en internet.
 - **Recordatorios.** «Recuérdame en media hora apagar el horno»: cuando toca, la píldora se abre un poco y te lo recuerda por tu nombre.
+- **Diagnóstico del PC.** Busca virus, archivos de Windows dañados, programas y tareas sospechosos, problemas del disco y de la red, y basura. Para arreglar algo, siempre te pregunta antes.
 - **Agenda.** Se conecta a Google Calendar: «¿qué tengo mañana?», «apunta dentista el jueves a las 5», recordatorios.
 - **Hábitos.** Cuánto tiempo pasas en cada app y web, tu día por horas y tus rachas. Todo se queda en tu PC.
 - **Traducción al vuelo.** Selecciona un texto en cualquier programa y pulsa `Ctrl + Alt + T`.

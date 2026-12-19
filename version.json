@@ -1,7 +1,7 @@
 {
-  "version": "1.9.4",
-  "notes": "Más seguro: te pregunta antes de actuar si ha leído algo de internet, bloquea comandos peligrosos, protege tus contraseñas, la app del iPhone solo funciona en tu red y las actualizaciones se verifican.",
+  "version": "1.9.5",
+  "notes": "Nuevo Diagnóstico del PC: busca virus, archivos de Windows dañados, programas y tareas sospechosos, problemas de disco y red, y basura. Antes de arreglar nada, siempre te pregunta.",
   "file": "NexusSetup.exe",
-  "size": 729550,
-  "sha256": "a3be29c18ed827b920058f433faa779c3f235436330ad8fa516556a16866c30d"
+  "size": 744232,
+  "sha256": "fb0f6a68194c7044743c12f56cc04dae4704712af1dba359f8c7777d2afbc826"
 }
