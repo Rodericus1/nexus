@@ -13,6 +13,23 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 
 </div>
 
+## Novedades de la 1.9.6: la app del iPhone, renovada
+
+- **Barra de cristal líquido.** La pestaña activa es una lente de cristal que se estira como una gota de agua al cambiar de sección, igual que en el PC.
+- **Pantalla de Inicio.** Al abrir la app: saludo con tu nombre, accesos rápidos (Hablar, Me gusta, Silencio, Bloquear), el tiempo, tus próximos recordatorios, la agenda y las noticias.
+- **Recordatorios en el móvil.** Añádelos escribiendo normal («en 20 minutos sacar la pizza»), márcalos como hechos, pospónlos 10 minutos o bórralos. Un punto rojo te avisa de los atrasados.
+- **Mini reproductor** siempre a mano encima de la barra, con la carátula de fondo, play/pausa, siguiente y la barra de progreso.
+- **Pantalla en directo mucho más fluida.** Pasa de una imagen por segundo a unas 20-25, por una sola conexión que lleva la imagen y el ratón. Se adapta a tu wifi y no gasta datos si la pantalla no cambia.
+- **Mueve el ratón arrastrando el dedo.** Como un touchpad encima de la pantalla:
+  - toca para hacer clic, y dos toques para doble clic;
+  - mantén pulsado para el clic derecho;
+  - mantén y arrastra para mover ventanas o seleccionar;
+  - con dos dedos subes y bajas.
+
+  Si lo prefieres, el modo «Toque» hace clic justo donde tocas.
+- **Varias pantallas.** Elige la pantalla 1, la 2 o «Ambas» a la vez, y lleva el ratón de una a otra.
+- **Pantalla completa.** Gira el móvil y ves el PC en grande.
+
 ## Novedades de la 1.9.5: Diagnóstico del PC
 
 - **Revisa tu ordenador.** Dile «revisa el PC» o «¿tengo virus?», o pulsa **Revisar ahora** en la nueva pestaña Diagnóstico. En menos de un minuto mira:
@@ -71,7 +88,7 @@ Todo en español, con un cerebro que puede funcionar **gratis y sin internet** e
 - **Agenda.** Se conecta a Google Calendar: «¿qué tengo mañana?», «apunta dentista el jueves a las 5», recordatorios.
 - **Hábitos.** Cuánto tiempo pasas en cada app y web, tu día por horas y tus rachas. Todo se queda en tu PC.
 - **Traducción al vuelo.** Selecciona un texto en cualquier programa y pulsa `Ctrl + Alt + T`.
-- **Desde el iPhone.** Una app web para chatear, ver la pantalla del PC, usarlo como touchpad, controlar la música y más. Fuera de casa, con [Tailscale](TAILSCALE.md).
+- **Desde el iPhone.** Una app web para chatear y controlar la música, ver tus recordatorios y tu agenda, y ver y manejar el PC en directo (una o varias pantallas) moviendo el ratón con el dedo. Fuera de casa, con [Tailscale](TAILSCALE.md).
 - **A tu gusto.** Modo claro u oscuro, colores (incluso el de la canción que suena), fondo de cristal o transparente, cara, esfera u ondas.
 
 <table>

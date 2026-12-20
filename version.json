@@ -1,7 +1,7 @@
 {
-  "version": "1.9.5",
-  "notes": "Nuevo Diagnóstico del PC: busca virus, archivos de Windows dañados, programas y tareas sospechosos, problemas de disco y red, y basura. Antes de arreglar nada, siempre te pregunta.",
+  "version": "1.9.6",
+  "notes": "App del iPhone renovada: barra de cristal líquido, pantalla de Inicio, recordatorios, mini reproductor, pantalla en directo mucho más fluida, ratón arrastrando el dedo y varias pantallas.",
   "file": "NexusSetup.exe",
-  "size": 744232,
-  "sha256": "fb0f6a68194c7044743c12f56cc04dae4704712af1dba359f8c7777d2afbc826"
+  "size": 755189,
+  "sha256": "4d4f1c392a8c17a35857aba989f8d1f804cd60d1a1e1f27862f87fc6af44fd9d"
 }
